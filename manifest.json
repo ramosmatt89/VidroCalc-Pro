@@ -1,0 +1,21 @@
+{
+  "name": "VidroCalc PRO",
+  "short_name": "VidroCalc",
+  "description": "Orçamentos profissionais para vidraceiros",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0B2038",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
